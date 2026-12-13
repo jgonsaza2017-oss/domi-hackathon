@@ -6,7 +6,7 @@ Aplicacion de consola en Java hecha para gestionar clientes, repartidores y pedi
 - **Johan Alexis Gonzalez Sanchez** (Trabajo individual)
 
 ## Video demo
-- [Ver video aqui](PEGA_AQUI_EL_LINK_CUANDO_LO_GRABES)
+- [Ver video aqui](https://drive.google.com/file/d/1LgatACzTDJQSxzn-kJ-fCBtI0EuDRgKv/view?usp=sharing)
 
 ## Como ejecutarlo en IntelliJ IDEA
 1. Clonar el repositorio y abrir la carpeta `Domi` en IntelliJ.
